@@ -1,0 +1,9 @@
+{
+  "stores": {
+    "100001": "Downtown Flagship",
+    "100002": "Airport Kiosk"
+  },
+  "excluded_tenders": ["House Account"],
+  "excluded_voids_receipt": true,
+  "on_read_problem": "reject"
+}

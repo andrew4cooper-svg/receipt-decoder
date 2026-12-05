@@ -1,0 +1,23 @@
+ACME OUTFITTERS
+DOWNTOWN FLAGSHIP
+Store: 100001
+120 Main Street
+Springfield, IL 62701
+Tel: (555) 010-0199
+
+Tran. No. 50000001-00000042
+Reg. No. 3
+10/21/26 2:30 PM
+Cashier            JORDAN
+
+1    LOGO TEE BLACK M          $24.99
+     100000123
+1    TRAVEL MUG 16OZ           $14.50
+     100000456
+
+        Subtotal:    $39.49
+        Sales Tax:    $2.88
+        Total:       $42.37
+
+        Visa:        $42.37
+                 4242

@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "receipt-decoder"
+version = "1.0.0"
+description = "Turn a customer's receipt photo (or PDF / HTML / text / Word copy) into a loyalty-reward decision with OCR, arithmetic self-checks and fraud checks."
+readme = "README.md"
+authors = [{ name = "Andrew Cooper" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "opencv-python-headless>=4.8",
+    "pillow>=10.0",
+    "pytesseract>=0.3.10",
+    "zxing-cpp>=2.2",
+]
+
+[project.optional-dependencies]
+pdf = ["pymupdf>=1.24"]
+heic = ["pillow-heif>=0.16"]
+dev = ["pytest>=8", "ruff>=0.6", "pymupdf>=1.24"]
+
+[project.scripts]
+receipt-decoder = "receipt_decoder.__main__:main"
+
+[tool.setuptools]
+packages = ["receipt_decoder"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["F", "E", "W", "B", "I", "UP"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["ocr: needs the Tesseract program (skipped automatically when it is not installed)"]

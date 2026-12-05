@@ -1,0 +1,89 @@
+{
+  "accepted": true,
+  "user_message": "Your receipt was accepted.",
+  "photo_check": {
+    "ok": true,
+    "retake": false,
+    "problems": [],
+    "metrics": {
+      "input_type": "text",
+      "photo_checks": "not applicable"
+    }
+  },
+  "decision": {
+    "schema_version": "2.0",
+    "decision": "eligible",
+    "reasons": [],
+    "missing_fields": [],
+    "user_message": "Your receipt was accepted.",
+    "rescan_message": null,
+    "eligible_amount": "$42.37",
+    "excluded_amount": "$0.00",
+    "loyalty_record": {
+      "transaction_number": "50000001-00000042",
+      "balance": "$42.37",
+      "date_time": "2026-10-21T14:30:00",
+      "card_last4": "4242",
+      "card_last4s": [
+        "4242"
+      ],
+      "tier": null,
+      "earn_rate": null,
+      "email": null
+    },
+    "fraud_check": {
+      "passed": true,
+      "implemented": true,
+      "reason": null
+    },
+    "tenders": [
+      {
+        "label": "Visa",
+        "last4": "4242",
+        "classification": "card",
+        "amount": "$42.37",
+        "value": "$42.37"
+      }
+    ],
+    "rules": [
+      {
+        "rule": "read_quality",
+        "status": "passed",
+        "detail": "all required values read and consistent"
+      },
+      {
+        "rule": "store",
+        "status": "passed",
+        "detail": "store number 100001 is approved"
+      },
+      {
+        "rule": "refund",
+        "status": "passed",
+        "detail": "not a refund or return"
+      },
+      {
+        "rule": "tender",
+        "status": "passed",
+        "detail": "card paid $42.37"
+      },
+      {
+        "rule": "excluded",
+        "status": "passed",
+        "detail": "no excluded payment types used"
+      },
+      {
+        "rule": "duplicate",
+        "status": "passed",
+        "detail": "transaction number 50000001-00000042 has not been awarded before"
+      }
+    ],
+    "receipt": {
+      "tran_no": "50000001-00000042",
+      "store_number": "100001",
+      "store_name": "Downtown Flagship",
+      "store_source": "store_number+name",
+      "store_name_match": true,
+      "local_datetime": "2026-10-21T14:30:00"
+    }
+  }
+}
